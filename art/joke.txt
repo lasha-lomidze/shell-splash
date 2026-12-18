@@ -1,0 +1,6 @@
+    "junior: Not sure how this          "senior: DO NOT TOUCH THAT FILE.
+     works, let me check."            Last guy who refactored it
+           \                            works at a bakery now."
+            o/                        \O/
+           /|                          |
+           / \                        / \
