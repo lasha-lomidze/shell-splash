@@ -1,0 +1,8 @@
+{
+  "_comment": "min_width: int (75) | default_colors: [] | art.<file>: { colors: [black,red,green,yellow,blue,magenta,cyan,white,bright_*], weight: int (1), enabled: bool (true) }",
+  "min_width": 75,
+  "default_colors": [],
+  "art": {
+    "batman.txt": { "colors": ["yellow", "bright_black"], "weight": 3 }
+  }
+}

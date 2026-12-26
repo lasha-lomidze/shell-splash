@@ -13,3 +13,6 @@
 # Logs & temp files
 *.log
 *.tmp
+
+# Generated cache
+.cache/
